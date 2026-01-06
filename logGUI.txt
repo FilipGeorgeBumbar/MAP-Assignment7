@@ -1,0 +1,1128 @@
+ID=1
+ExeStack:
+[(int v; (v = 4; (while(v > 0) (print(v); v = (v - 1)); print(v))))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[int v, (v = 4; (while(v > 0) (print(v); v = (v - 1)); print(v)))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[int v, (v = 4; (while(v > 0) (print(v); v = (v - 1)); print(v)))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(v = 4; (while(v > 0) (print(v); v = (v - 1)); print(v)))]
+SymTable:
+{v=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(v = 4; (while(v > 0) (print(v); v = (v - 1)); print(v)))]
+SymTable:
+{v=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[v = 4, (while(v > 0) (print(v); v = (v - 1)); print(v))]
+SymTable:
+{v=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[v = 4, (while(v > 0) (print(v); v = (v - 1)); print(v))]
+SymTable:
+{v=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(while(v > 0) (print(v); v = (v - 1)); print(v))]
+SymTable:
+{v=4}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(while(v > 0) (print(v); v = (v - 1)); print(v))]
+SymTable:
+{v=4}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=4}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=4}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(print(v); v = (v - 1)), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=4}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(print(v); v = (v - 1)), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=4}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[print(v), v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=4}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[print(v), v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=4}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=4}
+Out:
+[4]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=4}
+Out:
+[4]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=3}
+Out:
+[4]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=3}
+Out:
+[4]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(print(v); v = (v - 1)), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=3}
+Out:
+[4]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(print(v); v = (v - 1)), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=3}
+Out:
+[4]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[print(v), v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=3}
+Out:
+[4]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[print(v), v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=3}
+Out:
+[4]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=3}
+Out:
+[4, 3]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=3}
+Out:
+[4, 3]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=2}
+Out:
+[4, 3]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=2}
+Out:
+[4, 3]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(print(v); v = (v - 1)), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=2}
+Out:
+[4, 3]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(print(v); v = (v - 1)), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=2}
+Out:
+[4, 3]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[print(v), v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=2}
+Out:
+[4, 3]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[print(v), v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=2}
+Out:
+[4, 3]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=2}
+Out:
+[4, 3, 2]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=2}
+Out:
+[4, 3, 2]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=1}
+Out:
+[4, 3, 2]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=1}
+Out:
+[4, 3, 2]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(print(v); v = (v - 1)), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=1}
+Out:
+[4, 3, 2]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(print(v); v = (v - 1)), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=1}
+Out:
+[4, 3, 2]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[print(v), v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=1}
+Out:
+[4, 3, 2]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[print(v), v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=1}
+Out:
+[4, 3, 2]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=1}
+Out:
+[4, 3, 2, 1]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[v = (v - 1), while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=1}
+Out:
+[4, 3, 2, 1]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=0}
+Out:
+[4, 3, 2, 1]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[while(v > 0) (print(v); v = (v - 1)), print(v)]
+SymTable:
+{v=0}
+Out:
+[4, 3, 2, 1]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[print(v)]
+SymTable:
+{v=0}
+Out:
+[4, 3, 2, 1]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[print(v)]
+SymTable:
+{v=0}
+Out:
+[4, 3, 2, 1]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[]
+SymTable:
+{v=0}
+Out:
+[4, 3, 2, 1, 0]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(int v; (Ref(int) a; (v = 10; (new(a, 22); (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a))))))))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[int v, (Ref(int) a; (v = 10; (new(a, 22); (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a)))))))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[int v, (Ref(int) a; (v = 10; (new(a, 22); (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a)))))))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(Ref(int) a; (v = 10; (new(a, 22); (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a)))))))]
+SymTable:
+{v=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(Ref(int) a; (v = 10; (new(a, 22); (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a)))))))]
+SymTable:
+{v=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[Ref(int) a, (v = 10; (new(a, 22); (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a))))))]
+SymTable:
+{v=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[Ref(int) a, (v = 10; (new(a, 22); (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a))))))]
+SymTable:
+{v=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(v = 10; (new(a, 22); (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a))))))]
+SymTable:
+{a=(0, int), v=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(v = 10; (new(a, 22); (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a))))))]
+SymTable:
+{a=(0, int), v=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[v = 10, (new(a, 22); (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a)))))]
+SymTable:
+{a=(0, int), v=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[v = 10, (new(a, 22); (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a)))))]
+SymTable:
+{a=(0, int), v=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(new(a, 22); (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a)))))]
+SymTable:
+{a=(0, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(new(a, 22); (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a)))))]
+SymTable:
+{a=(0, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[new(a, 22), (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a))))]
+SymTable:
+{a=(0, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[new(a, 22), (fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a))))]
+SymTable:
+{a=(0, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a))))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{1=22}
+
+ID=1
+ExeStack:
+[(fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))); (print(v); print(rH(a))))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{1=22}
+
+ID=1
+ExeStack:
+[fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))), (print(v); print(rH(a)))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{1=22}
+
+ID=1
+ExeStack:
+[fork((writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))), (print(v); print(rH(a)))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{1=22}
+
+ID=1
+ExeStack:
+[(print(v); print(rH(a)))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{1=22}
+
+ID=2
+ExeStack:
+[(writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{1=22}
+
+ID=1
+ExeStack:
+[(print(v); print(rH(a)))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{1=22}
+
+ID=2
+ExeStack:
+[(writeHeap(a, 30); (v = 32; (print(v); print(rH(a)))))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{1=22}
+
+ID=1
+ExeStack:
+[print(v), print(rH(a))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{1=22}
+
+ID=2
+ExeStack:
+[writeHeap(a, 30), (v = 32; (print(v); print(rH(a))))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{1=22}
+
+ID=1
+ExeStack:
+[print(v), print(rH(a))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{1=22}
+
+ID=2
+ExeStack:
+[writeHeap(a, 30), (v = 32; (print(v); print(rH(a))))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[]
+FileTable:
+
+Heap:
+{1=22}
+
+ID=1
+ExeStack:
+[print(rH(a))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[10]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=2
+ExeStack:
+[(v = 32; (print(v); print(rH(a))))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[10]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=1
+ExeStack:
+[print(rH(a))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[10]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=2
+ExeStack:
+[(v = 32; (print(v); print(rH(a))))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[10]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=1
+ExeStack:
+[]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[10, 30]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=2
+ExeStack:
+[v = 32, (print(v); print(rH(a)))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[10, 30]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=2
+ExeStack:
+[v = 32, (print(v); print(rH(a)))]
+SymTable:
+{a=(1, int), v=10}
+Out:
+[10, 30]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=2
+ExeStack:
+[(print(v); print(rH(a)))]
+SymTable:
+{a=(1, int), v=32}
+Out:
+[10, 30]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=2
+ExeStack:
+[(print(v); print(rH(a)))]
+SymTable:
+{a=(1, int), v=32}
+Out:
+[10, 30]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=2
+ExeStack:
+[print(v), print(rH(a))]
+SymTable:
+{a=(1, int), v=32}
+Out:
+[10, 30]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=2
+ExeStack:
+[print(v), print(rH(a))]
+SymTable:
+{a=(1, int), v=32}
+Out:
+[10, 30]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=2
+ExeStack:
+[print(rH(a))]
+SymTable:
+{a=(1, int), v=32}
+Out:
+[10, 30, 32]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=2
+ExeStack:
+[print(rH(a))]
+SymTable:
+{a=(1, int), v=32}
+Out:
+[10, 30, 32]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=2
+ExeStack:
+[]
+SymTable:
+{a=(1, int), v=32}
+Out:
+[10, 30, 32, 30]
+FileTable:
+
+Heap:
+{1=30}
+
+ID=1
+ExeStack:
+[(int x; (x = true; print(x)))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[int x, (x = true; print(x))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[int x, (x = true; print(x))]
+SymTable:
+{}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(x = true; print(x))]
+SymTable:
+{x=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[(x = true; print(x))]
+SymTable:
+{x=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[x = true, print(x)]
+SymTable:
+{x=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
+ID=1
+ExeStack:
+[x = true, print(x)]
+SymTable:
+{x=0}
+Out:
+[]
+FileTable:
+
+Heap:
+{}
+
